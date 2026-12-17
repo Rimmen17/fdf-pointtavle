@@ -342,7 +342,7 @@ function renderAdmin() {
   if (!admin || $("eds").contains(document.activeElement)) return;
   $("eds").innerHTML = [...rows].sort((a, b) => a.id - b.id).map(h => `<div class="ed" data-id="${h.id}">
     <input class="n" value="${esc(h.navn)}" maxlength="40" aria-label="Holdnavn">
-    <button data-add="-1">−1</button><button data-add="1">+1</button><button data-add="5">+5</button><button data-add="10">+10</button>
+    <button data-add="-50">−50</button><button data-add="-10">−10</button><button data-add="10">+10</button><button data-add="50">+50</button>
     <input class="p" type="number" value="${h.point}" aria-label="Point">
     <button class="main" data-save>Gem</button>
     <button class="del" data-del>Slet hold</button></div>`).join("");
